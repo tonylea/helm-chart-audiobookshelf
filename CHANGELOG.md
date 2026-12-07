@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.1.1](https://github.com/tonylea/helm-chart-audiobookshelf/compare/v1.1.0...v1.1.1) (2026-12-07)
+
+### Bug Fixes
+
+* leave resources unset unless given ([57c7502](https://github.com/tonylea/helm-chart-audiobookshelf/commit/57c750200378b115fd400944a85b62d301d049ee))
+
+### Documentation
+
+* state the recommended requests ([aaa44a3](https://github.com/tonylea/helm-chart-audiobookshelf/commit/aaa44a35a5ee6c17f2b110deaf933fa02a3e209f))
+
 ## [1.1.0](https://github.com/tonylea/helm-chart-audiobookshelf/compare/v1.0.0...v1.1.0) (2026-11-14)
 
 ### Features
