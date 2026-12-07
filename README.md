@@ -20,7 +20,7 @@ It exposes no Prometheus metrics, so the chart has no `ServiceMonitor` or dashbo
 | --- | --- |
 | `image.repository` | `ghcr.io/advplyr/audiobookshelf` |
 | `image.tag` | the chart's `appVersion` |
-| `resources` | requests `cpu: 25m`, `memory: 128Mi`; no limits |
+| `resources` | none |
 | `persistence.config` | `size: 1Gi`, the cluster's default class |
 | `persistence.metadata` | `size: 5Gi`, the cluster's default class |
 | `libraries` | none |
