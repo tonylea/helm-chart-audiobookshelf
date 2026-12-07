@@ -33,14 +33,24 @@ tests:
           path: spec.template.spec.containers[0].readinessProbe.httpGet.path
           value: /healthcheck
 
-  - it: requests CPU and memory, with no limits
+  - it: sets resources only when given
+    asserts:
+      - notExists:
+          path: spec.template.spec.containers[0].resources
+
+  - it: passes resources through
+    set:
+      resources:
+        requests:
+          cpu: 1m
+          memory: 117Mi
     asserts:
       - equal:
           path: spec.template.spec.containers[0].resources
           value:
             requests:
-              cpu: 25m
-              memory: 128Mi
+              cpu: 1m
+              memory: 117Mi
 
   - it: keeps config and metadata on the release's claims
     asserts:

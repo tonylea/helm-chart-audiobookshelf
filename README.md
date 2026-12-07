@@ -20,7 +20,7 @@ It exposes no Prometheus metrics, so the chart has no `ServiceMonitor` or dashbo
 | --- | --- |
 | `image.repository` | `ghcr.io/advplyr/audiobookshelf` |
 | `image.tag` | the chart's `appVersion` |
-| `resources` | requests `cpu: 25m`, `memory: 128Mi`; no limits |
+| `resources` | none |
 | `persistence.config` | `size: 1Gi`, the cluster's default class |
 | `persistence.metadata` | `size: 5Gi`, the cluster's default class |
 | `libraries` | none |
@@ -28,6 +28,8 @@ It exposes no Prometheus metrics, so the chart has no `ServiceMonitor` or dashbo
 | `httpRoute.enabled` | `false` |
 | `httpRoute.parentRefs` | none; required when enabled |
 | `httpRoute.hostnames` | none |
+
+Recommended `resources`: requests `cpu: 1m`, `memory: 117Mi`.
 
 Each `persistence` entry also takes `labels`, added to its claim's own, for example to opt it into a storage system's backups.
 

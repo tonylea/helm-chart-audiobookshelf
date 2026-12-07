@@ -3,10 +3,7 @@ image:
   # Empty uses the chart's appVersion.
   tag: ""
 
-resources:
-  requests:
-    cpu: 25m
-    memory: 128Mi
+resources: {}
 
 # ReadWriteOnce claims for audiobookshelf's own state. An empty storageClassName uses the cluster's default class.
 # labels are added to the claim's own, for example to opt it into a storage system's backups.
